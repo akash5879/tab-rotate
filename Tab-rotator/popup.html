@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tab Rotator</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 260px; padding: 12px; }
+    label { display:block; margin-top:8px; font-size:13px; }
+    input[type="number"] { width:100%; padding:6px; box-sizing:border-box; margin-top:6px; }
+    button { margin-top:10px; width:49%; padding:8px; border:none; border-radius:6px; cursor:pointer; }
+    #start { background:#2e7d32; color:white; }
+    #stop { background:#c62828; color:white; }
+    #status { margin-top:10px; font-size:13px; color:#555; }
+    .row { display:flex; gap:6px; }
+  </style>
+</head>
+<body>
+  <h3 style="margin:0 0 8px 0">Tab Rotator</h3>
+ 
+  <label for="interval">Interval (seconds)</label>
+  <input id="interval" type="number" min="1" step="1" value="10" />
+ 
+  <div class="row">
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+  </div>
+ 
+  <div id="status">Loading…</div>
+ 
+  <script src="popup.js"></script>
+</body>
+</html>
